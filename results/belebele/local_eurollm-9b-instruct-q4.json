@@ -1,12 +1,12 @@
 {
   "model": "local/eurollm-9b-instruct-q4",
-  "score": 0.74,
-  "correct": 74,
-  "total": 100,
+  "score": 0.7541899441340782,
+  "correct": 675,
+  "total": 895,
   "errors": 0,
-  "elapsed_s": 22.3,
-  "limit": 100,
+  "elapsed_s": 183.8,
+  "limit": 895,
   "method": "5-shot generative A/B/C/D",
   "dataset": "facebook/belebele lvs_Latn",
-  "timestamp": "2026-05-23T15:55:23.139614"
+  "timestamp": "2026-05-23T18:16:08.437132"
 }
