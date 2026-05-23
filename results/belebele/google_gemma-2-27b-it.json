@@ -1,0 +1,12 @@
+{
+  "model": "google/gemma-2-27b-it",
+  "score": 0.88,
+  "correct": 88,
+  "total": 100,
+  "errors": 0,
+  "elapsed_s": 73.4,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T13:21:34.223754"
+}

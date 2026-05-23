@@ -1,0 +1,12 @@
+{
+  "model": "prime-intellect/intellect-3",
+  "score": 0.0,
+  "correct": 0,
+  "total": 100,
+  "errors": 10,
+  "elapsed_s": 2.1,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:56:39.705361"
+}

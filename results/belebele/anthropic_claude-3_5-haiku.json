@@ -1,0 +1,12 @@
+{
+  "model": "anthropic/claude-3.5-haiku",
+  "score": 0.9,
+  "correct": 90,
+  "total": 100,
+  "errors": 0,
+  "elapsed_s": 13.0,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:52:15.889735"
+}

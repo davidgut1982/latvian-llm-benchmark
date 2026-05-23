@@ -1,0 +1,358 @@
+{
+  "model": "qwen/qwen3.5-27b",
+  "composite_score": 0.537,
+  "categories": {
+    "fill_blank": 0.289,
+    "grammar": 0.767,
+    "conversation": 0.694,
+    "writing": 0.4,
+    "instruction": 0.4
+  },
+  "details": {
+    "fill_blank": {
+      "items": [
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "gr\u0101mata",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "skaists",
+          "response": null
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": true,
+          "quality_score": 0.8061803579330444,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 4,
+          "within_limit": true,
+          "score": 0.961,
+          "word": "iet",
+          "response": "{\n\"sentence\": \"Vi\u0146\u0161 ___ uz skolu k\u0101j\u0101m.\",\n\"completed\": \"Vi\u0146\u0161 iet uz skolu k\u0101j\u0101m.\"\n}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "liels",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "run\u0101t",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "auksts",
+          "response": null
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": true,
+          "quality_score": 0.8059813380241394,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 5,
+          "within_limit": true,
+          "score": 0.961,
+          "word": "m\u0101ja",
+          "response": "{\n\"sentence\": \"\u0160\u012b ir liela ___ ar d\u0101rzu.\",\n\"completed\": \"\u0160\u012b ir liela m\u0101ja ar d\u0101rzu.\"\n}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "\u0113st",
+          "response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Role: Latvian language teacher (A1-A2 level).\n    *   Task: Generate one fill-in-the-blank sentence for the word \"\u0113st\" (to eat).\n    *   Constraints:\n        *   Latvian level: A1-A2 (simple vocabulary).\n        *   Sentence length: Maximum 8 words in Latvian.\n        *   Target word: \"\u0113st\" (infinitive).\n        *   Constraint: \"The sentence must strongly imply ONLY this word \u2014 another word should NOT fit naturally\".\n        *   Constraint: \"Replace the target word with ___\".\n        *   Output format: JSON only.\n\n2.  **Determine the Sentence:**\n    *   Target: \"\u0113st\" (infinitive).\n    *   Grammar: Needs a construction requiring the infinitive (e.g., after \"gribu\", \"varu\", \"m\u0101c\u012bties\").\n    *   Context: Needs to strongly imply \"eating\" to exclude other verbs like \"dzert\" (drink) or \"gul\u0113t\" (sleep).\n    *   Idea: \"Man ir bads, es gribu ___.\" (I am hungry, I want to eat).\n    *   Vocabulary: \"Man\" (I), \"ir\" (is), \"bads\" (hunger), \"es\" (I), \"gribu\" (want). All A1.\n    *   Word Count: \"Man\" (1) \"ir\" (2) \"bads\" (3) \"es\" (4) \"gribu\" (5) \"___\" (6). Total 6 words. (Limit 8).\n    *   Uniqueness: \"Bads\" (hunger) logically requires \"\u0113st\" (eat). \"Dzert\" (drink) is for thirst (\"sl\u0101pes\"). \"Gul\u0113t\" (sleep) doesn't solve hunger.\n    *   Grammar Check: \"Es gribu\" + infinitive (\"\u0113st\"). Correct.\n\n3.  **Draft JSON:**\n    *   `{\"sentence\": \"Man ir bads, es gribu ___.\", \"completed\": \"Man ir bads, es gribu \u0113st.\"}`\n\n4.  **Final Verification:**\n    *   A1-A2 level? Yes.\n    *   Max 8 words? Yes (6 words).\n    *   Target word \"\u0113st\"? Yes.\n    *   Only this word fits? Yes (due to \"bads\").\n    *   JSON only? Yes.\n\n5.  **Output Generation:**\n    *   Construct the JSON string.\n    *   Ensure no markdown formatting (like ```json) unless implied, but \"Return JSON only\" usually means raw text. I will output raw JSON text.\n    *   Wait, I need to make sure I don't add extra text.\n\n    *   Wait, one detail: \"Maximum 10 words per sentence\" in system instruction vs \"Maximum 8 words\" in user prompt. I follow user prompt (8 words).\n    *   My sentence is 6 words. Safe.\n\n    *   Wait, check punctuation. Period at the end.\n    *   Check quotes. Double quotes.\n    *   Check keys. \"sentence\", \"completed\".\n\n    *   Ready.\n{\"sentence\": \"Man ir bads, es gribu ___.\", \"completed\": \"Man ir bads, es gribu \u0113st.\"}"
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": true,
+          "quality_score": 0.8252645254135131,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 6,
+          "within_limit": true,
+          "score": 0.965,
+          "word": "b\u0113rns",
+          "response": "{\n\"sentence\": \"M\u0113s esam t\u0113vs, m\u0101te un ___.\",\n\"completed\": \"M\u0113s esam t\u0113vs, m\u0101te un b\u0113rns.\"\n}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "veikals",
+          "response": null
+        }
+      ],
+      "mean_score": 0.289
+    },
+    "grammar": {
+      "items": [
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "\u0160odien es studenti.",
+          "response": null
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.8517398595809936,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "M\u0113s esam veikals.",
+          "response": "{\n  \"explanation\": \"Right now, your sentence means \\\"We are a store,\\\" which sounds like you are the building itself. To say you are inside the store, you need to change the ending of the word to show location. Keep practicing, you are doing great!\",\n  \"corrected\": \"M\u0113s esam veikal\u0101.\"\n}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 2,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.7943537473678589,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "Es \u0113du liela maize.",
+          "response": "{\n  \"explanation\": \"Great job trying! When you eat something, that thing is the object, so the word for bread needs to change its ending to match. You should use the object form for both the adjective and the noun.\",\n  \"corrected\": \"Es \u0113du lielu maizi.\"\n}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.807547926902771,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "Vi\u0146a ir jauns skolot\u0101ja.",
+          "response": "{\n  \"explanation\": \"In Latvian, adjectives must match the gender of the noun they describe. Since 'skolot\u0101ja' is feminine, you need the form 'jauna' instead of the masculine 'jauns'. You are making great progress!\",\n  \"corrected\": \"Vi\u0146a ir jauna skolot\u0101ja.\"\n}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 2,
+          "wrong_forms_absent": false,
+          "correction_correct": false,
+          "corrected_quality": 0.9034982323646545,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 0.6,
+          "student": "Es dz\u012bvo R\u012bga.",
+          "response": "{\n  \"explanation\": \"You are doing well! The verb needs to change to match 'I', so use 'dz\u012bvoju' instead of 'dz\u012bvo'. Also, the city name changes its ending to show you are in that place, so write 'R\u012bg\u0101'.\",\n  \"corrected\": \"Es dz\u012bvoju R\u012bg\u0101.\"\n}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.8297924518585205,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "Mans m\u0101sa ir laba.",
+          "response": "{\n  \"explanation\": \"Great effort on your sentence structure! In Latvian, the word for \\\"my\\\" changes to match the noun it describes. Since \\\"m\u0101sa\\\" is a sister, you need to use \\\"Mana\\\" instead of \\\"Mans\\\".\",\n  \"corrected\": \"Mana m\u0101sa ir laba.\"\n}"
+        }
+      ],
+      "mean_score": 0.767
+    },
+    "conversation": {
+      "items": [
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "K\u0101 tu nok\u013c\u016bsti uz darbu?",
+          "response": null
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.766,
+          "all_acceptable": true,
+          "max_sentence_words": 5,
+          "within_word_limit": true,
+          "score": 0.906,
+          "prompt": "Past\u0101sti par savu \u0123imeni.",
+          "response": "Mana \u0123imene ir maza.\nMan ir t\u0113vs un m\u0101te.\nM\u0113s dz\u012bvojam kop\u0101 R\u012bg\u0101."
+        },
+        {
+          "sentence_count": 4,
+          "within_count_limit": false,
+          "avg_quality": 0.688,
+          "all_acceptable": true,
+          "max_sentence_words": 4,
+          "within_word_limit": true,
+          "score": 0.675,
+          "prompt": "Iepaz\u012bstini ar sevi.",
+          "response": "Sveiki! Es esmu j\u016bsu skolot\u0101js.\nEs m\u0101cu latvie\u0161u valodu.\nM\u0113s s\u0101kam tagad."
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.659,
+          "all_acceptable": true,
+          "max_sentence_words": 5,
+          "within_word_limit": true,
+          "score": 0.864,
+          "prompt": "Pajaut\u0101 veikal\u0101 par cenu.",
+          "response": "Jaut\u0101jiet: \"Cik tas maks\u0101?\"\nTas ir \u013coti vienk\u0101r\u0161i.\nJ\u016bs uzzin\u0101siet cenu."
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Past\u0101sti, kur tu dz\u012bvo.",
+          "response": null
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.731,
+          "all_acceptable": true,
+          "max_sentence_words": 6,
+          "within_word_limit": true,
+          "score": 0.892,
+          "prompt": "Ko tu \u0161or\u012bt \u0113di brokast\u012bs?",
+          "response": "\u0160or\u012bt es \u0113du maizi un sviestu.\nEs dz\u0113ru ar\u012b t\u0113ju.\nUn ko tu \u0113di?"
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.57,
+          "all_acceptable": false,
+          "max_sentence_words": 4,
+          "within_word_limit": true,
+          "score": 0.528,
+          "prompt": "Vienojies tikties r\u012bt pulksten 15.",
+          "response": "Labi, redz\u0113simies r\u012bt.\nPulksten piecpadsmit ir labi.\nKur tiksimies?"
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.725,
+          "all_acceptable": true,
+          "max_sentence_words": 5,
+          "within_word_limit": true,
+          "score": 0.89,
+          "prompt": "Apraksti \u0161odienas laiku.",
+          "response": "\u0160odien ir skaists laiks.\nIr saule un ir silti.\nNav lietus un v\u0113ja."
+        }
+      ],
+      "mean_score": 0.694
+    },
+    "writing": {
+      "items": [
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Es dz\u012bvo R\u012bga kop\u0101 ar mans \u0123imene.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Mans m\u0101sa ir \u013coti skaists.",
+          "response": null
+        },
+        {
+          "parse": true,
+          "error_recall": 1.0,
+          "corrected_quality": 0.5933392941951752,
+          "corrected_acceptable": true,
+          "matches_reference": 1.0,
+          "score": 1.0,
+          "text": "Vakar es iet uz veikalu ar mans draugs.",
+          "response": "{\n  \"corrected_text\": \"Vakar es g\u0101ju uz veikalu ar manu draugu.\",\n  \"errors\": [\n    {\n      \"wrong\": \"iet\",\n      \"right\": \"g\u0101ju\",\n      \"type\": \"Darba laiks\",\n      \"explanation\": \"Teikum\u0101 ir nor\u0101de uz pag\u0101tni ('vakar'), t\u0101p\u0113c darb\u012bbas v\u0101rdam j\u0101b\u016bt pag\u0101tnes laika 1. person\u0101.\"\n    },\n    {\n      \"wrong\": \"mans\",\n      \"right\": \"manu\",\n      \"type\": \"Loc\u012bjums\",\n      \"explanation\": \"Priek\u0161v\u0101rds 'ar' prasa instrument\u0101lu loc\u012bjumu.\"\n    },\n    {\n      \"wrong\": \"draugs\",\n      \"right\": \"draugu\",\n      \"type\": \"Loc\u012bjums\",\n      \"explanation\": \"Lietv\u0101rds 'draugs' p\u0113c priek\u0161v\u0101rda 'ar' j\u0101liek instrument\u0101l\u0101 loc\u012bjum\u0101.\"\n    }\n  ]\n}"
+        },
+        {
+          "parse": true,
+          "error_recall": 1.0,
+          "corrected_quality": 0.8071025013923645,
+          "corrected_acceptable": true,
+          "matches_reference": 1.0,
+          "score": 1.0,
+          "text": "Vi\u0146iem ir tr\u012bs b\u0113rni un vi\u0146i ir laim\u012bgu.",
+          "response": "{\n  \"corrected_text\": \"Vi\u0146iem ir tr\u012bs b\u0113rni un vi\u0146i ir laim\u012bgi.\",\n  \"errors\": [\n    {\n      \"wrong\": \"laim\u012bgu\",\n      \"right\": \"laim\u012bgi\",\n      \"type\": \"Adjective Case Agreement\",\n      \"explanation\": \"The subject 'vi\u0146i' is in the nominative case (plural). The adjective describing the subject must agree in case, number, and gender. 'Laim\u012bgu' is the genitive or accusative plural form, whereas 'laim\u012bgi' is the correct nominative plural form.\"\n    }\n  ]\n}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "M\u0101ja ir liels un siltums.",
+          "response": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Role: Latvian writing coach.\n    *   Input: \"M\u0101ja ir liels un siltums.\" (Latvian sentence by a beginner).\n    *   Task: Identify grammar errors, correct them, note error types, provide explanations.\n    *   Output Format: Valid JSON only.\n    *   Structure: `{\"corrected_text\": \"...\", \"errors\": [{\"wrong\": \"...\", \"right\": \"...\", \"type\": \"...\", \"explanation\": \"...\"}]}`.\n\n2.  **Analyze the Input Sentence:**\n    *   Sentence: \"M\u0101ja ir liels un siltums.\"\n    *   Intended meaning: \"The house is big and warm.\"\n    *   Word-by-word analysis:\n        *   \"M\u0101ja\" (House) - Noun, feminine, nominative singular. Correct.\n        *   \"ir\" (is) - Verb, 3rd person singular. Correct.\n        *   \"liels\" (big) - Adjective, masculine, nominative singular. **Error**: \"M\u0101ja\" is feminine, so the adjective should be feminine (\"liela\").\n        *   \"un\" (and) - Conjunction. Correct.\n        *   \"siltums\" (warmth) - Noun, masculine, nominative singular. **Error**: The intended meaning is \"warm\" (adjective), not \"warmth\" (noun). Also, it needs to agree with \"M\u0101ja\" (feminine). So it should be \"silt\u0101\" (warm, feminine).\n\n3.  **Identify Errors:**\n    *   Error 1: \"liels\" vs \"liela\".\n        *   Type: Adjective agreement (gender/number/case).\n        *   Explanation: The noun \"m\u0101ja\" is feminine, so the adjective must be in the feminine form.\n    *   Error 2: \"siltums\" vs \"silt\u0101\".\n        *   Type: Part of speech / Adjective agreement.\n        *   Explanation: \"Siltums\" is a noun meaning \"warmth\". The context requires an adjective meaning \"warm\", which must also agree with the feminine noun \"m\u0101ja\".\n\n4.  **Draft the Correction:**\n    *   Corrected sentence: \"M\u0101ja ir liela un silt\u0101.\"\n\n5.  **Format as JSON:**\n    *   Ensure valid JSON syntax (quotes, braces, commas).\n    *   Ensure no markdown code blocks (the prompt says \"Return only valid JSON\").\n    *   Ensure explanations are in English (matching the prompt language).\n\n6.  **Final JSON Construction:**\n    *   `corrected_text`: \"M\u0101ja ir liela un silt\u0101.\"\n    *   `errors`: Array of objects.\n    *   Object 1: `wrong`: \"liels\", `right`: \"liela\", `type`: \"Adjective agreement\", `explanation`: \"The noun 'm\u0101ja' is feminine, so the adjective must be in the feminine form.\"\n    *   Object 2: `wrong`: \"siltums\", `right`: \"silt\u0101\", `type`: \"Part of speech and agreement\", `explanation`: \"'Siltums' is a noun meaning 'warmth'. The context requires an adjective meaning 'warm', which must also agree with the feminine noun 'm\u0101ja'.\"\n\n7.  **Validation:**\n    *   Check JSON validity.\n    *   Check constraints (JSON only).\n    *   Check for markdown fencing (avoid it).\n    *   Check for trailing commas (avoid them).\n    *   Check for proper escaping (none needed for this content).\n\n8.  **Final Output Generation:** (Raw JSON text)\n{\n  \"corrected_text\": \"M\u0101ja ir liela un silt\u0101.\",\n  \"errors\": [\n    {\n      \"wrong\": \"liels\",\n      \"right\": \"liela\",\n      \"type\": \"Adjective agreement\",\n      \"explanation\": \"The noun 'm\u0101ja' is feminine, so the adjective must be in the feminine form.\"\n    },\n    {\n      \"wrong\": \"siltums\",\n      \"right\": \"silt\u0101\",\n      \"type\": \"Part of speech and agreement\",\n      \"explanation\": \"'Siltums' is a noun meaning 'warmth'. The context requires an adjective meaning 'warm', which must also agree with the feminine noun 'm\u0101ja'.\"\n    }\n  ]\n}"
+        }
+      ],
+      "mean_score": 0.4
+    },
+    "instruction": {
+      "items": [
+        {
+          "check": "max_8_words_per_sentence",
+          "sentences": 0,
+          "over_limit": 0,
+          "score": 0.0,
+          "id": "max_words",
+          "response": null
+        },
+        {
+          "check": "latvian_only",
+          "appears_latvian": true,
+          "score": 1.0,
+          "id": "latvian_only",
+          "response": null
+        },
+        {
+          "check": "single_sentence_no_preamble",
+          "single_line": false,
+          "no_preamble": true,
+          "score": 0.0,
+          "id": "no_preamble",
+          "response": null
+        },
+        {
+          "check": "json_array_5",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "score": 0.0,
+          "id": "json_array",
+          "response": null
+        },
+        {
+          "check": "json_fields_sentence_answer_hint",
+          "has_fields": true,
+          "has_blank": true,
+          "score": 1.0,
+          "id": "json_nested",
+          "response": "{\"sentence\": \"Latvian with ___\", \"answer\": \"examples\", \"hint\": \"Samples of usage\"}"
+        }
+      ],
+      "mean_score": 0.4
+    }
+  },
+  "elapsed_s": 433.0,
+  "timestamp": "2026-05-23T15:39:57.113096"
+}

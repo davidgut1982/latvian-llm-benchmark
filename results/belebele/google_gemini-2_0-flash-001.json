@@ -1,0 +1,12 @@
+{
+  "model": "google/gemini-2.0-flash-001",
+  "score": 0.9393939393939394,
+  "correct": 93,
+  "total": 100,
+  "errors": 1,
+  "elapsed_s": 48.4,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T13:22:22.634424"
+}

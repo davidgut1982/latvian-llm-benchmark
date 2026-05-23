@@ -1,0 +1,301 @@
+{
+  "model": "deepseek/deepseek-r1-distill-qwen-32b",
+  "composite_score": 0.12,
+  "categories": {
+    "fill_blank": 0.0,
+    "grammar": 0.0,
+    "conversation": 0.4,
+    "writing": 0.0,
+    "instruction": 0.2
+  },
+  "details": {
+    "fill_blank": {
+      "items": [
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "\u0113st",
+          "response": "\u010a\u010a{\"sentence\":\"Es\u0120___\u0120leva.\",\"completed\":\"Es\u0120estu\u0120leva.\"}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "gr\u0101mata",
+          "response": "\u010a\u010a{\"sentence\":\"Man\u0120pat\u00c4\u00abk\u0120las\u00c4\u00abt\u0120___.\",\"completed\":\"Man\u0120pat\u00c4\u00abk\u0120las\u00c4\u00abt\u0120gr\u00c4\u0123mata.\"}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "iet",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "m\u0101ja",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "liels",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "skaists",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "run\u0101t",
+          "response": "\u010a\u010a{\"sentence\":\"Es\u0120___\u0120telefona\",\"completed\":\"Es\u0120run\u00c4\u0123ju\u0120telefona\"}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "b\u0113rns",
+          "response": "\u010a\u010a```json\u010a{\u010a\u0120\u0120\"sentence\":\u0120\"___"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "veikals",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "auksts",
+          "response": null
+        }
+      ],
+      "mean_score": 0.0
+    },
+    "grammar": {
+      "items": [
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "Es \u0113du liela maize.",
+          "response": "\u010a\u010a{\"explanation\":\"Great\u0120effort!\u0120In\u0120Latvian,\u0120when\u0120you\u0120talk\u0120about\u0120something\u0120you're\u0120doing\u0120to\u0120an\u0120object,\u0120you\u0120need\u0120to\u0120use\u0120the\u0120object\u0120form\u0120of\u0120the\u0120noun.\u0120Here,\u0120'maize'\u0120is\u0120the\u0120subject\u0120form,\u0120and\u0120'maizi'\u0120is\u0120the\u0120object\u0120form.\u0120So,\u0120when\u0120you're\u0120talking\u0120about\u0120eating\u0120the\u0120bread,\u0120you\u0120should\u0120use\u0120'maizi'.\",\"corrected\":\"Es\u0113dulielumaizi.\"}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "Vi\u0146a ir jauns skolot\u0101ja.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "\u0160odien es studenti.",
+          "response": "\u010a\u010a{\"explanation\":\"Great\u0120effort!\u0120In\u0120Latvian,\u0120when\u0120talking\u0120about\u0120yesterday,\u0120we\u0120use\u0120the\u0120past\u0120tense\u0120of\u0120the\u0120verb.\u0120Also,\u0120since\u0120you're\u0120talking\u0120about\u0120yourself,\u0120we\u0120need\u0120to\u0120use\u0120the\u0120singular\u0120form\u0120of\u0120the\u0120noun.\u0120Let\u0120me\u0120show\u0120you"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "M\u0113s esam veikals.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "Es dz\u012bvo R\u012bga.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "Mans m\u0101sa ir laba.",
+          "response": null
+        }
+      ],
+      "mean_score": 0.0
+    },
+    "conversation": {
+      "items": [
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Ko tu \u0161or\u012bt \u0113di brokast\u012bs?",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "K\u0101 tu nok\u013c\u016bsti uz darbu?",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Past\u0101sti par savu \u0123imeni.",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Apraksti \u0161odienas laiku.",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Iepaz\u012bstini ar sevi.",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Pajaut\u0101 veikal\u0101 par cenu.",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Past\u0101sti, kur tu dz\u012bvo.",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Vienojies tikties r\u012bt pulksten 15.",
+          "response": null
+        }
+      ],
+      "mean_score": 0.4
+    },
+    "writing": {
+      "items": [
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "M\u0101ja ir liels un siltums.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Mans m\u0101sa ir \u013coti skaists.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Vakar es iet uz veikalu ar mans draugs.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Es dz\u012bvo R\u012bga kop\u0101 ar mans \u0123imene.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Vi\u0146iem ir tr\u012bs b\u0113rni un vi\u0146i ir laim\u012bgu.",
+          "response": null
+        }
+      ],
+      "mean_score": 0.0
+    },
+    "instruction": {
+      "items": [
+        {
+          "check": "latvian_only",
+          "appears_latvian": true,
+          "score": 1.0,
+          "id": "latvian_only",
+          "response": null
+        },
+        {
+          "check": "max_8_words_per_sentence",
+          "sentences": 0,
+          "over_limit": 0,
+          "score": 0.0,
+          "id": "max_words",
+          "response": null
+        },
+        {
+          "check": "single_sentence_no_preamble",
+          "single_line": false,
+          "no_preamble": true,
+          "score": 0.0,
+          "id": "no_preamble",
+          "response": null
+        },
+        {
+          "check": "json_fields_sentence_answer_hint",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "score": 0.0,
+          "id": "json_nested",
+          "response": null
+        },
+        {
+          "check": "json_array_5",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "score": 0.0,
+          "id": "json_array",
+          "response": null
+        }
+      ],
+      "mean_score": 0.2
+    }
+  },
+  "elapsed_s": 151.0,
+  "timestamp": "2026-05-23T16:20:39.605511"
+}

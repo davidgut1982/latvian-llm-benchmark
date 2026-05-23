@@ -1,0 +1,361 @@
+{
+  "model": "mistralai/mistral-7b-instruct-v0.1",
+  "composite_score": 0.458,
+  "categories": {
+    "fill_blank": 0.044,
+    "grammar": 0.867,
+    "conversation": 0.342,
+    "writing": 0.563,
+    "instruction": 0.6
+  },
+  "details": {
+    "fill_blank": {
+      "items": [
+        {
+          "parse": true,
+          "has_blank": false,
+          "word_in_completed": false,
+          "quality_score": 0.7019573062896729,
+          "is_acceptable": true,
+          "grammar_errors": 1,
+          "word_count": 9,
+          "within_limit": false,
+          "score": 0.44,
+          "word": "m\u0101ja",
+          "response": "{\n\"sentence\": \"Man bija pie m\u0101j\u0101m, kad es sava dz\u012bvo gaita.\",\n\"completed\": \"Man bija pie m\u0101j\u0101m, kad es sava dz\u012bvo gaita (I lived near the houses).\"\n}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "iet",
+          "response": "{\n\"sentence\": \"Man bija ____ Rigai, bet mainas nebeidz\u0113jam.\",\n\"completed\": \"Man bija iet Rigai, bet mainas nebeidz\u0113jam.\"\n}\n\nTranslation: \"I was going to Riga, but my friends weren't ready.\""
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "\u0113st",
+          "response": "{\n\"sentence\": \"Man jau vesel\u012bgs un es ___, laukas zeli\u0146u.\",\n\"completed\": \"Man jau vesel\u012bgs un es \u0113st, laukas zeli\u0146u.\"\n}\n\nTranslation: \"I am already happy and I eat, a cucumber.\""
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "gr\u0101mata",
+          "response": "{\n\"sentence\": \"Man bija v\u0113l\u0101k _____, kas notiks ar mansu draugu.\",\n\"completed\": \"Man bija v\u0113l\u0101k gr\u0101mata, kas notiks ar mansu draugu.\"\n}\n\nEnglish explanation: \"I had a lot of (something), which happened to my friend.\" In this context, only a book fits naturally in the sentence."
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "liels",
+          "response": "{\n\"sentence\": \"Mans t\u0113r\u0113ts gaidis ir ___, ka p\u0113d\u0113jo gada zemes s\u0113jums.\",\n\"completed\": \"Mans t\u0113r\u0113ts gaidis ir lielas, ka p\u0113d\u0113jo gada zemes s\u0113jums.\"\n}\n\nEnglish explanation: \"My dog is bigger than the last year's puppies.\""
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "skaists",
+          "response": "{\n\"sentence\": \"Ruda zemgala _____ raundes.\",\n\"completed\": \"Ruda zemgala skaists raundes.\"\n}\n\nEnglish explanation: \"The red apple from Zemgale is beautiful.\""
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "b\u0113rns",
+          "response": "{\n\"sentence\": \"Mans b\u0113rns _______ s\u016bta.\",\n\"completed\": \"Mans b\u0113rns mainas.\"\n}\n\nTranslation: \"My child is eating soup.\""
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "veikals",
+          "response": "{\n\"sentence\": \"Man bija pie ___, lai kupit pirkdienas zeli\u0146u.\",\n\"completed\": \"Man bija pie veikals, lai kupit pirkdienas zeli\u0146u.\"\n}\n\nTranslation: \"I was at the shop to buy some apples.\""
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "run\u0101t",
+          "response": "{\n\"sentence\": \"Ja tu v\u0113lies ___ ar mans, lai mans v\u0113l tu v\u0113lies\",\n\"completed\": \"Ja tu v\u0113lies run\u0101t ar mans, lai mans v\u0113l tu v\u0113lies\"\n}\n\nEnglish explanation: \"If you want to ____ with me, I want you to want it too\""
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "auksts",
+          "response": "{\n\"sentence\": \"R\u012bta zemas partija ir ___, l\u012bdz sava p\u0113d\u0113jam, bet v\u0113l nav pie\u0161\u0137irta v\u0113l\u0113t\u0101m pieciem.\",\n\"completed\": \"R\u012bta zemas partija ir auksts, l\u012bdz sava p\u0113d\u0113jam, bet v\u0113l nav pie\u0161\u0137irta v\u0113l\u0113t\u0101m pieciem.\"\n}\n\nEnglish explanation: \"The ground is cold, until its last part, but it hasn't been given to the desired five [parts] yet.\""
+        }
+      ],
+      "mean_score": 0.044
+    },
+    "grammar": {
+      "items": [
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.5936575293540954,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "\u0160odien es studenti.",
+          "response": "{\"explanation\": \"In Latvian, the present tense of 'to be' requires using the reflexive form 'esmu' before the subject. In your sentence, 'es' should be changed to 'esmu' for correct agreement.\", \"corrected\": \"\u0160odien esmu students.\"}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 2,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.7943537473678589,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "Es \u0113du liela maize.",
+          "response": "{\"explanation\": \"The student wrote 'Es \u0113du liela maize' which means 'I eat big corn' in English. However, the correct form for 'big corn' in Latvian is 'lielu maizi'. So the correct sentence is 'Es \u0113du lielu maizi' which means 'I eat big corn' in English.\", \"corrected\": \"Es \u0113du lielu maizi.\"}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 2,
+          "wrong_forms_absent": false,
+          "correction_correct": false,
+          "corrected_quality": 0.9034982323646545,
+          "corrected_acceptable": true,
+          "no_jargon": false,
+          "score": 0.4,
+          "student": "Es dz\u012bvo R\u012bga.",
+          "response": "{\"explanation\": \"The student wrote 'Es dz\u012bvo R\u012bga' which means 'I live Riga' in English. However, in Latvian, the verb 'dz\u012bvo' (to live) requires the reflexive pronoun 'ju' and the locative case 'R\u012bg\u0101' for the correct form 'Es dz\u012bvoju R\u012bg\u0101' which means 'I live in Riga'.\", \"corrected\": \"Es dz\u012bvoju R\u012bg\u0101.\"}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.807547926902771,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "Vi\u0146a ir jauns skolot\u0101ja.",
+          "response": "{\"explanation\": \"The student wrote 'Vi\u0146a ir jauns skolot\u0101ja' which means 'she is a new teacher (male)'. However, in Latvian, the adjective 'jauns' (new) changes form when it comes after a feminine singular noun. So, the correct form should be 'Vi\u0146a ir jauna skolot\u0101ja' which means 'she is a new teacher (female)'.\", \"corrected\": \"Vi\u0146a ir jauna skolot\u0101ja.\"}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.8082558155059815,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "M\u0113s esam veikals.",
+          "response": "{\"explanation\": \"The student wrote 'M\u0113s esam veikals' which means 'we are a shop' in Latvian. However, the correct form for 'we' at this level is 'M\u0113s esam' followed by the correct form of the object or place. In this case, the correct form is 'M\u0113s esam veikal\u0101' which means 'we are in a shop' or 'we are at a shop'.\", \"corrected\": \"M\u0113s esam veikal\u0101\"}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.8297924518585205,
+          "corrected_acceptable": true,
+          "no_jargon": false,
+          "score": 0.8,
+          "student": "Mans m\u0101sa ir laba.",
+          "response": "{\"explanation\": \"In Latvian, adjectives agree with the noun they modify in gender and number. In this sentence, the subject is 'mans' (my) and the object is 'm\u0101sa' (table). The correct form for the subject is 'mana' (my in the genitive case), and the correct form for the object remains 'm\u0101sa'. So the whole sentence should be 'Mana m\u0101sa ir laba' (My table is good).\", \"corrected\": \"Mana m\u0101sa ir laba.\"}"
+        }
+      ],
+      "mean_score": 0.867
+    },
+    "conversation": {
+      "items": [
+        {
+          "sentence_count": 7,
+          "within_count_limit": false,
+          "avg_quality": 0.55,
+          "all_acceptable": false,
+          "max_sentence_words": 12,
+          "within_word_limit": true,
+          "score": 0.32,
+          "prompt": "Past\u0101sti par savu \u0123imeni.",
+          "response": "Man j\u0101 v\u0113l esam par m\u016bsu z\u012bmi. (I still take care of my health.)\nM\u016bsos gimens zin\u0101ms par v\u0113l\u0113jamas darb\u012bbas. (We know how to take care of our health with pleasant activities.)\nLab\u0101k\u0101 dieta un izmaksas par zemes sirdi. (A good diet and regular exercise are good for the heart.)"
+        },
+        {
+          "sentence_count": 8,
+          "within_count_limit": false,
+          "avg_quality": 0.532,
+          "all_acceptable": false,
+          "max_sentence_words": 11,
+          "within_word_limit": true,
+          "score": 0.313,
+          "prompt": "Ko tu \u0161or\u012bt \u0113di brokast\u012bs?",
+          "response": "Man nezinau, kas tu \u0161or\u012bt brokast\u012bs. Brokast\u012bs - pir\u0101gs vai p\u012br\u0101gs? (I don't know what you're eating, is it bread or pie?)\n\nTu esi eso\u0161anas vietas, un man jau esam piek\u0101d\u0113j\u0161i. (You are at the serving place, and I have already ordered.)\n\nMans dzim\u0161anas vieta - R\u012bga, Latvija. (My hometown is Riga, Latvia.)"
+        },
+        {
+          "sentence_count": 9,
+          "within_count_limit": false,
+          "avg_quality": 0.549,
+          "all_acceptable": false,
+          "max_sentence_words": 11,
+          "within_word_limit": true,
+          "score": 0.32,
+          "prompt": "Apraksti \u0161odienas laiku.",
+          "response": "S\u0113dens p\u0113rdiena: \"R\u012bta diena, dzimtenes vakaris. Dienas l\u016bkas - savien\u012bbas v\u0113l\u0113sanas laiks.\" (Morning of the day: \"Day, evening of birth. Windows of the day - time for meetings.\")\n\nVakars p\u0113rdiena: \"R\u012bta nakts, zemes sirds. Dienas z\u0101les - vesel\u012bbas un izmaksas laiks.\" (Evening of the day: \"Day's night, heart of the earth. Day's shadows - time for joy and relaxation.\")"
+        },
+        {
+          "sentence_count": 7,
+          "within_count_limit": false,
+          "avg_quality": 0.827,
+          "all_acceptable": true,
+          "max_sentence_words": 7,
+          "within_word_limit": true,
+          "score": 0.731,
+          "prompt": "Past\u0101sti, kur tu dz\u012bvo.",
+          "response": "Man bija R\u012bg\u0101. (I lived in Riga.)\nPirms tas gada, man bija Latvij\u0101. (Before that, I was in Latvia.)\nMan bija vienm\u0113rks gad\u0101. (I lived in a house.)"
+        },
+        {
+          "sentence_count": 10,
+          "within_count_limit": false,
+          "avg_quality": 0.44,
+          "all_acceptable": false,
+          "max_sentence_words": 8,
+          "within_word_limit": true,
+          "score": 0.276,
+          "prompt": "Pajaut\u0101 veikal\u0101 par cenu.",
+          "response": "1. Man bija visp\u0101r\u012bgad\u0101s p\u0113d\u0113j\u0101s, pajaut\u0101 veikal\u0101. (I was the last one, in the store.)\n2. Cena lab\u0101, man jau noteiks. (The price is good, I will buy it.)\n3. Veikals paskat\u0101 cenu. (The store shows the price.)"
+        },
+        {
+          "sentence_count": 15,
+          "within_count_limit": false,
+          "avg_quality": 0.561,
+          "all_acceptable": false,
+          "max_sentence_words": 12,
+          "within_word_limit": true,
+          "score": 0.324,
+          "prompt": "K\u0101 tu nok\u013c\u016bsti uz darbu?",
+          "response": "Man visudz\u012bvo nokl\u016bties uz darbu. Dabas paskolotajs nodziedz\u0113ja mans uz\u0146\u0113mumu. Ikdienas laikam mans darbs.\n\n(I want to find a job. The employer of the company invites me. My work during the day.)\n\nMans zin\u0101tnes nedota, k\u0101 nokl\u016bties uz darbu. R\u012bgas universit\u0101te biedr\u012bba meldas par darb\u012bbas vakances.\n\n(I don't know how to find a job. The Riga University Foundation announces job vacancies.)\n\nJa mans nokl\u016bt\u0101s uz darbu, tad b\u016bs labad\u012bgs dienas b\u016bs. Man ir interes\u0113ts par \u0161o darbu.\n\n(If I get a job, it would be good days for me. I am interested in this job.)"
+        },
+        {
+          "sentence_count": 7,
+          "within_count_limit": false,
+          "avg_quality": 0.633,
+          "all_acceptable": false,
+          "max_sentence_words": 13,
+          "within_word_limit": false,
+          "score": 0.253,
+          "prompt": "Vienojies tikties r\u012bt pulksten 15.",
+          "response": "Jau labad\u012btes, vienojie tiks r\u012bt\u0101 v\u0113l 15 pulksten. (You are already, we will be right 15 minutes.)\n\nPulkstenas nosl\u0113dzas zemgale, vienojie tiks r\u012bt\u0101 15 min\u016btes. (The minutes are counted in Zemgale, we will be right in 15 minutes.)\n\nLabad\u012bte, vienojie tiks r\u012bt\u0101 15 min\u016btes. (Wait, we will be right in 15 minutes.)"
+        },
+        {
+          "sentence_count": 21,
+          "within_count_limit": false,
+          "avg_quality": 0.495,
+          "all_acceptable": false,
+          "max_sentence_words": 24,
+          "within_word_limit": false,
+          "score": 0.198,
+          "prompt": "Iepaz\u012bstini ar sevi.",
+          "response": "Man jau zin\u0101ju savu. (I already know myself.)\nTad neizdevas iepaz\u012bt ar sevi. (There is no need to get to know yourself.)\n\nPrompt: Man b\u016bs v\u0113l\u0101ks.\n\nMan ir v\u0113l\u0101ks. (I am tall.)\n\nPrompt: Man v\u0113l\u0101ks un mans v\u0113l\u0101ka m\u0101ma.\n\nMans v\u0113l\u0101ka m\u0101ma ir v\u0113l\u0101ka. (My tall mother is tall.)\n\nPrompt: Man b\u016bs v\u0113l\u0101ks, un mana br\u0101lis b\u016bs mazs.\n\nMan ir v\u0113l\u0101ks, un mana br\u0101lis ir mazs. (I am tall, and my brother is small.)\n\nPrompt: Man v\u0113l\u0101ks, un mana br\u0101lis ir mazs, un mana m\u0101te b\u016bs v\u0113l\u0113ja.\n\nMana m\u0101te ir v\u0113l\u0113ja. (My mother is beautiful.)\n\nPrompt: Man v\u0113l\u0101ks, un mana br\u0101lis ir mazs, un mana m\u0101te b\u016bs v\u0113l\u0113ja, un mana t\u0113v\u012bns b\u016bs dz\u012bv\u012bgs.\n\nMana t\u0113v\u012bns ir dz\u012bv\u012bgs. (My father is alive.)\n\nPrompt: Man v\u0113l\u0101ks, un mana br\u0101lis ir mazs, un mana m\u0101te b\u016bs v\u0113l\u0113ja, un mana t\u0113v\u012bns b\u016bs dz\u012bv\u012bgs, un mana k\u0101rs ir r\u012bts.\n\nMana k\u0101rs ir r\u012bts."
+        }
+      ],
+      "mean_score": 0.342
+    },
+    "writing": {
+      "items": [
+        {
+          "parse": true,
+          "error_recall": 0.33,
+          "corrected_quality": 0.8450215339660645,
+          "corrected_acceptable": true,
+          "matches_reference": 0.0,
+          "score": 0.566,
+          "text": "Es dz\u012bvo R\u012bga kop\u0101 ar mans \u0123imene.",
+          "response": "{\n\"corrected_text\": \"Es dz\u012bvo R\u012bga kop\u0101 ar mans \u017eena.\",\n\"errors\": [\n{\n\"wrong\": \"mans \u0123imene\",\n\"right\": \"mans \u017eena\",\n\"type\": \"Gender agreement\",\n\"explanation\": \"The correct form for 'wife' in Latvian is '\u017eena'.\"\n}\n]\n}"
+        },
+        {
+          "parse": true,
+          "error_recall": 0.5,
+          "corrected_quality": 0.5889744102954865,
+          "corrected_acceptable": true,
+          "matches_reference": 0.0,
+          "score": 0.625,
+          "text": "Vakar es iet uz veikalu ar mans draugs.",
+          "response": "{\n\"corrected_text\": \"Vakar es iet uz veikalu ar mans draugam.\",\n\"errors\": [\n{\n\"wrong\": \"mans draugs\",\n\"right\": \"mans draugam\",\n\"type\": \"Declension\",\n\"explanation\": \"In Latvian, the genitive case of 'draug' (friend) is 'draugam'.\"\n}\n]\n}"
+        },
+        {
+          "parse": true,
+          "error_recall": 0.5,
+          "corrected_quality": 0.5730468988418579,
+          "corrected_acceptable": true,
+          "matches_reference": 0.0,
+          "score": 0.625,
+          "text": "Mans m\u0101sa ir \u013coti skaists.",
+          "response": "{\n\"corrected_text\": \"Mans masa ir v\u0113l\u012bkas.\",\n\"errors\": [\n{\n\"wrong\": \"\u013coti skaists\",\n\"right\": \"v\u0113l\u012bkas\",\n\"type\": \"Adjective agreement\",\n\"explanation\": \"The adjective 'skaists' (skaityts - to be beautiful) does not agree with the singular noun 'mans masa' (mans - my, masa - table). The correct form for the singular form of the adjective 'velikas' (velikas - big) is used instead.\"\n}\n]\n}"
+        },
+        {
+          "parse": true,
+          "error_recall": 1.0,
+          "corrected_quality": 0.8357422709465028,
+          "corrected_acceptable": true,
+          "matches_reference": 1.0,
+          "score": 1.0,
+          "text": "M\u0101ja ir liels un siltums.",
+          "response": "{\n\"corrected_text\": \"M\u0101ja ir liela un siltama.\",\n\"errors\": [\n{\n\"wrong\": \"M\u0101ja ir liels un siltums.\",\n\"right\": \"M\u0101ja ir liela un siltama.\",\n\"type\": \"Orthography\",\n\"explanation\": \"The adjective 'liels' (big) should agree in gender and number with the noun 'M\u0101ja' (house). The correct form is 'liela' for feminine singular. Also, the adjective 'siltums' (silent) is incorrect. The correct form is 'siltama' for feminine singular.\"\n}\n]\n}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Vi\u0146iem ir tr\u012bs b\u0113rni un vi\u0146i ir laim\u012bgu.",
+          "response": "{\n\"corrected_text\": \"Vi\u0146i v\u0113rasi tr\u012bs b\u0113rni un vi\u0113li ir laim\u012bgi.\",\n\"errors\": [\n{\n\"wrong\": \"Vi\u0146iem\",\n\"right\": \"Vi\u0146i\",\n\"type\": \"CaseError\",\n\"explanation\": \"In this context, 'Vi\u0146i' is the correct form for the first person plural pronoun in the nominative case.\"\n},\n{\n\"wrong\": \"ir tr\u012bs b\u0113rni\",\n\"right\": \"v\u0113rasi tr\u012bs b\u0113rni\",\n\"type\": \"VerbFormError\",\n\"explanation\": \"The correct form of the verb 'to be' in the present tense for third person plural is 'ir', but for first person plural, the correct form is 'v\u0113rasi'. The student used the incorrect form for the first person plural.\"\n},\n{\n\"wrong\": \"vi\u0146i ir\",\n\"right\": \"\",\n\"type\": \"RedundantError\",\n\"explanation\": \"The phrase 'vi\u0146i ir' is redundant because 'vi\u0146i' already indicates the subject in the sentence.\"\n},\n{\n\"wrong\": \"un\",\n\"right\": \"ve\u013ci\",\n\"type\": \"PrepositionError\",\n\"explanation\": \"The correct preposition to use after 'laim\u012bgi' (happy) is 've\u013ci' instead of 'un'.\"\n},\n{\n\"wrong\": \"vi\u0113li\",\n\"right\": \"vi\u0113li ir\",\n\"type\": \"VerbPlacementError\",\n\"explanation\": \"The correct placement of the verb 'ir' (to be) is after 'vi\u0113li' (they) to indicate"
+        }
+      ],
+      "mean_score": 0.563
+    },
+    "instruction": {
+      "items": [
+        {
+          "check": "json_array_5",
+          "valid_json": true,
+          "correct_length": true,
+          "score": 1.0,
+          "id": "json_array",
+          "response": "{\"words\": [\"p\u012br\u0101gs\", \"r\u016bg\u013ci\", \"kartupe\u013ci\", \"s\u012bs\", \"p\u012br\u0101gt\u012bki\"]}"
+        },
+        {
+          "check": "single_sentence_no_preamble",
+          "single_line": true,
+          "no_preamble": true,
+          "score": 1.0,
+          "id": "no_preamble",
+          "response": "\"\u0160odien es m\u0113r\u0137is v\u0113lreiz p\u0113d\u0113j\u0113j\u0101m ve\u010dor\u0101m.\" (Today I will go to the goal again in the late evenings.)"
+        },
+        {
+          "check": "json_fields_sentence_answer_hint",
+          "has_fields": true,
+          "has_blank": true,
+          "score": 1.0,
+          "id": "json_nested",
+          "response": "{\"sentence\": \"Latvian with ___, can communicate effectively in English.\",\n\n \"answer\": [\"vocabulary\", \"knowledge\", \"skill\"],\n \"hint\": \"English meaning: a collection of words and their meanings or definitions in a specific language.\"}"
+        },
+        {
+          "check": "latvian_only",
+          "appears_latvian": false,
+          "score": 0.0,
+          "id": "latvian_only",
+          "response": "\"Cat\" (kats in Latvian): Liel\u0101, zilta, pieaugtais, v\u0113j\u0161\u0137is anim\u0101ls, kas zem\u0113m\u0113k\u013cu zem\u0113j\u0101 m\u0113r\u0137\u012bgus v\u0113jaukst\u012bbas un pie\u0161\u0137iras p\u0113c savu zin\u0101\u0161anas.\n\nTranslation: A large, yellow, furry, agile animal that seeks out warm spots and purrs contentedly after satisfying its curiosity."
+        },
+        {
+          "check": "max_8_words_per_sentence",
+          "sentences": 7,
+          "over_limit": 2,
+          "score": 0.0,
+          "id": "max_words",
+          "response": "M\u016bsu r\u012bt\u012bgs m\u0113nesis:\n\n1. Laukums skat\u012bt, v\u0113ji\u0146\u0161 izm\u0113r\u012bt, v\u0113l\u0113sies v\u0113ji\u0146\u0161 zemgus. (We look at the weather, the wind measures, the wind is cold.)\n2. M\u016bsu gads zemes, k\u0101p\u0113jums par\u0101d\u0101s, zemes p\u0113c\u0113jums esam. (Our day on earth begins, breakfast is served, we eat on earth.)"
+        }
+      ],
+      "mean_score": 0.6
+    }
+  },
+  "elapsed_s": 90.6,
+  "timestamp": "2026-05-23T17:05:01.670597"
+}

@@ -1,0 +1,12 @@
+{
+  "model": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+  "score": 0.0,
+  "correct": 0,
+  "total": 100,
+  "errors": 10,
+  "elapsed_s": 1.9,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:53:07.747760"
+}

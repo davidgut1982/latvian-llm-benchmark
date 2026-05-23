@@ -1,0 +1,12 @@
+{
+  "model": "z-ai/glm-4.5",
+  "score": 0.9850746268656716,
+  "correct": 66,
+  "total": 100,
+  "errors": 33,
+  "elapsed_s": 12.9,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:56:10.983627"
+}

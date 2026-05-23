@@ -1,0 +1,12 @@
+{
+  "model": "liquid/lfm-2-24b-a2b",
+  "score": 0.29,
+  "correct": 29,
+  "total": 100,
+  "errors": 0,
+  "elapsed_s": 5.0,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:57:05.588297"
+}

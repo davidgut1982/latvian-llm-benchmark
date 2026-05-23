@@ -1,0 +1,12 @@
+{
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "score": 0.8737430167597765,
+  "correct": 782,
+  "total": 895,
+  "errors": 0,
+  "elapsed_s": 97.1,
+  "limit": 895,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T17:43:14.395323"
+}

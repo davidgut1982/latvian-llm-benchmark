@@ -1,0 +1,12 @@
+{
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "score": 0.79,
+  "correct": 79,
+  "total": 100,
+  "errors": 0,
+  "elapsed_s": 5.6,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:15:13.120160"
+}

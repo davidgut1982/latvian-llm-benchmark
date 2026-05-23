@@ -1,0 +1,12 @@
+{
+  "model": "baidu/ernie-4.5-300b-a47b",
+  "score": 0.94,
+  "correct": 94,
+  "total": 100,
+  "errors": 0,
+  "elapsed_s": 21.6,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T15:01:14.141549"
+}

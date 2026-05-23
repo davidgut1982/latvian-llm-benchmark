@@ -1,0 +1,12 @@
+{
+  "model": "deepseek/deepseek-chat-v3-0324",
+  "score": 0.8617021276595744,
+  "correct": 81,
+  "total": 100,
+  "errors": 6,
+  "elapsed_s": 14.6,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:17:47.138098"
+}

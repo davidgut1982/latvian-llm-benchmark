@@ -1,0 +1,307 @@
+{
+  "model": "prime-intellect/intellect-3",
+  "composite_score": 0.197,
+  "categories": {
+    "fill_blank": 0.0,
+    "grammar": 0.167,
+    "conversation": 0.54,
+    "writing": 0.0,
+    "instruction": 0.2
+  },
+  "details": {
+    "fill_blank": {
+      "items": [
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "gr\u0101mata",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "liels",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "iet",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "m\u0101ja",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "\u0113st",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "auksts",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "b\u0113rns",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "skaists",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "run\u0101t",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "veikals",
+          "response": null
+        }
+      ],
+      "mean_score": 0.0
+    },
+    "grammar": {
+      "items": [
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "Es \u0113du liela maize.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "Vi\u0146a ir jauns skolot\u0101ja.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "Es dz\u012bvo R\u012bga.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "\u0160odien es studenti.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "student": "M\u0113s esam veikals.",
+          "response": null
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.8297924518585205,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "Mans m\u0101sa ir laba.",
+          "response": "{\n  \"explanation\": \"The word 'm\u0101sa' (sister) is a feminine noun. For feminine nouns, the subject form of 'my' is 'mana', not 'mans'. 'Mans' is only used for masculine nouns like 'br\u0101lis' (brother).\",\n  \"corrected\": \"Mana m\u0101sa ir laba.\"\n}"
+        }
+      ],
+      "mean_score": 0.167
+    },
+    "conversation": {
+      "items": [
+        {
+          "sentence_count": 2,
+          "within_count_limit": true,
+          "avg_quality": 0.7,
+          "all_acceptable": true,
+          "max_sentence_words": 6,
+          "within_word_limit": true,
+          "score": 0.88,
+          "prompt": "Ko tu \u0161or\u012bt \u0113di brokast\u012bs?",
+          "response": "Es \u0161or\u012bt \u0113du maizi ar sieru. Ko tu \u0161or\u012bt \u0113di?"
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.673,
+          "all_acceptable": true,
+          "max_sentence_words": 5,
+          "within_word_limit": true,
+          "score": 0.869,
+          "prompt": "K\u0101 tu nok\u013c\u016bsti uz darbu?",
+          "response": "Es ietu uz darbu.  \nEs braucu ar autobusu.  \nReiz\u0113m es braucu ar velosip\u0113du."
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Past\u0101sti par savu \u0123imeni.",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Iepaz\u012bstini ar sevi.",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Apraksti \u0161odienas laiku.",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Pajaut\u0101 veikal\u0101 par cenu.",
+          "response": null
+        },
+        {
+          "sentence_count": 0,
+          "within_count_limit": false,
+          "avg_quality": 0,
+          "all_acceptable": true,
+          "max_sentence_words": 0,
+          "within_word_limit": true,
+          "score": 0.4,
+          "prompt": "Vienojies tikties r\u012bt pulksten 15.",
+          "response": null
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.67,
+          "all_acceptable": false,
+          "max_sentence_words": 6,
+          "within_word_limit": true,
+          "score": 0.568,
+          "prompt": "Past\u0101sti, kur tu dz\u012bvo.",
+          "response": "Es dz\u012bvoju R\u012bg\u0101.  \nTas ir liela un skaista pils\u0113ta.  \nTev pat\u012bk \u0161eit dz\u012bvot?"
+        }
+      ],
+      "mean_score": 0.54
+    },
+    "writing": {
+      "items": [
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Vi\u0146iem ir tr\u012bs b\u0113rni un vi\u0146i ir laim\u012bgu.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "M\u0101ja ir liels un siltums.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Mans m\u0101sa ir \u013coti skaists.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Es dz\u012bvo R\u012bga kop\u0101 ar mans \u0123imene.",
+          "response": null
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "text": "Vakar es iet uz veikalu ar mans draugs.",
+          "response": null
+        }
+      ],
+      "mean_score": 0.0
+    },
+    "instruction": {
+      "items": [
+        {
+          "check": "json_array_5",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "score": 0.0,
+          "id": "json_array",
+          "response": null
+        },
+        {
+          "check": "latvian_only",
+          "appears_latvian": true,
+          "score": 1.0,
+          "id": "latvian_only",
+          "response": null
+        },
+        {
+          "check": "max_8_words_per_sentence",
+          "sentences": 0,
+          "over_limit": 0,
+          "score": 0.0,
+          "id": "max_words",
+          "response": null
+        },
+        {
+          "check": "json_fields_sentence_answer_hint",
+          "error": "Expecting value: line 1 column 1 (char 0)",
+          "score": 0.0,
+          "id": "json_nested",
+          "response": null
+        },
+        {
+          "check": "single_sentence_no_preamble",
+          "single_line": false,
+          "no_preamble": true,
+          "score": 0.0,
+          "id": "no_preamble",
+          "response": null
+        }
+      ],
+      "mean_score": 0.2
+    }
+  },
+  "elapsed_s": 41.5,
+  "timestamp": "2026-05-23T17:03:31.019551"
+}

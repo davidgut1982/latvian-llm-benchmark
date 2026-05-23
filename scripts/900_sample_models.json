@@ -1,0 +1,17 @@
+[
+  "amazon/nova-lite-v1",
+  "amazon/nova-micro-v1",
+  "google/gemma-3-12b-it",
+  "google/gemma-3-27b-it",
+  "ibm-granite/granite-4.1-8b",
+  "meta-llama/llama-3.1-70b-instruct",
+  "meta-llama/llama-3.3-70b-instruct",
+  "meta-llama/llama-4-scout",
+  "mistralai/ministral-3b-2512",
+  "mistralai/mistral-nemo",
+  "mistralai/mistral-small-3.2-24b-instruct",
+  "nousresearch/hermes-3-llama-3.1-70b",
+  "nousresearch/hermes-4-70b",
+  "qwen/qwen-2.5-72b-instruct",
+  "qwen/qwen3-coder-30b-a3b-instruct"
+]

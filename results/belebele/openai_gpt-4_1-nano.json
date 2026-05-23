@@ -1,0 +1,12 @@
+{
+  "model": "openai/gpt-4.1-nano",
+  "score": 0.8,
+  "correct": 80,
+  "total": 100,
+  "errors": 0,
+  "elapsed_s": 77.0,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T12:55:18.664715"
+}

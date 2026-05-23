@@ -1,0 +1,413 @@
+{
+  "model": "anthropic/claude-3.5-haiku",
+  "composite_score": 0.846,
+  "categories": {
+    "fill_blank": 0.763,
+    "grammar": 0.867,
+    "conversation": 0.768,
+    "writing": 0.98,
+    "instruction": 1.0
+  },
+  "details": {
+    "fill_blank": {
+      "items": [
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": true,
+          "quality_score": 0.7974367141723633,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 5,
+          "within_limit": true,
+          "score": 0.959,
+          "word": "\u0113st",
+          "response": "{\n    \"sentence\": \"Es gribu kaut ko ___.\",\n    \"completed\": \"Es gribu kaut ko \u0113st.\"\n}"
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": false,
+          "quality_score": 0.5821651935577392,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 7,
+          "within_limit": true,
+          "score": 0.716,
+          "word": "iet",
+          "response": "{\n    \"sentence\": \"M\u0113s tagad _____ uz veikalu p\u0113c maizes.\",\n    \"completed\": \"M\u0113s tagad iesim uz veikalu p\u0113c maizes.\"\n}"
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": true,
+          "quality_score": 0.8159420967102051,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 5,
+          "within_limit": true,
+          "score": 0.963,
+          "word": "liels",
+          "response": "{\n    \"sentence\": \"Mans m\u0101jas suns ir ___.\",\n    \"completed\": \"Mans m\u0101jas suns ir liels.\"\n}"
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": false,
+          "quality_score": 0.9029249906539917,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 4,
+          "within_limit": true,
+          "score": 0.781,
+          "word": "m\u0101ja",
+          "response": "{\n    \"sentence\": \"Es dz\u012bvoju \u0161aj\u0101 ___.\",\n    \"completed\": \"Es dz\u012bvoju \u0161aj\u0101 m\u0101j\u0101.\"\n}"
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": false,
+          "quality_score": 0.8520249247550964,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 4,
+          "within_limit": true,
+          "score": 0.77,
+          "word": "gr\u0101mata",
+          "response": "{\n    \"sentence\": \"Es lasu skaisto ___ bibliot\u0113k\u0101.\",\n    \"completed\": \"Es lasu skaisto gr\u0101matu bibliot\u0113k\u0101.\"\n}"
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": true,
+          "quality_score": 0.5846949458122254,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 5,
+          "within_limit": true,
+          "score": 0.917,
+          "word": "skaists",
+          "response": "{\n    \"sentence\": \"\u0160is m\u0101konis ir \u013coti ___.\",\n    \"completed\": \"\u0160is m\u0101konis ir \u013coti skaists.\"\n}"
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": true,
+          "quality_score": 0.8616759777069092,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 5,
+          "within_limit": true,
+          "score": 0.972,
+          "word": "run\u0101t",
+          "response": "{\n    \"sentence\": \"Es gribu ar tevi ___.\",\n    \"completed\": \"Es gribu ar tevi run\u0101t.\"\n}"
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": true,
+          "quality_score": 0.8105540752410889,
+          "is_acceptable": true,
+          "grammar_errors": 0,
+          "word_count": 5,
+          "within_limit": true,
+          "score": 0.962,
+          "word": "auksts",
+          "response": "{\n    \"sentence\": \"\u0160odien \u0101r\u0101 ir \u013coti ___.\",\n    \"completed\": \"\u0160odien \u0101r\u0101 ir \u013coti auksts.\"\n}"
+        },
+        {
+          "parse": true,
+          "has_blank": true,
+          "word_in_completed": true,
+          "quality_score": 0.46819538950920103,
+          "is_acceptable": false,
+          "grammar_errors": 1,
+          "word_count": 5,
+          "within_limit": true,
+          "score": 0.594,
+          "word": "veikals",
+          "response": "{\n    \"sentence\": \"Es iepirkos liel\u0101 ___ pie m\u0101jas.\",\n    \"completed\": \"Es iepirkos liel\u0101 veikals pie m\u0101jas.\"\n}"
+        },
+        {
+          "parse": false,
+          "score": 0.0,
+          "details": "json_parse_failed",
+          "word": "b\u0113rns",
+          "response": "{\n    \"sentence\": \"___ ir maza auguma un s\u0113maida.\",\n    \"\n\"\u0113rmaza auguma un s.\",maida.\"\n}"
+        }
+      ],
+      "mean_score": 0.763
+    },
+    "grammar": {
+      "items": [
+        {
+          "parse": true,
+          "right_forms_present": 2,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.7943537473678589,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "Es \u0113du liela maize.",
+          "response": "{\n    \"explanation\": \"The word 'maize' (bread) needs to be in the object form when it follows the verb '\u0113du' (eat). Also, the adjective 'liels' (big) must match the object's form and gender.\", \n    \"corrected\": \"Es \u0113du lielu maizi.\"\n}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.807547926902771,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "Vi\u0146a ir jauns skolot\u0101ja.",
+          "response": "{\n    \"explanation\": \"In Latvian, adjectives must match the gender of the noun they describe. 'Skolot\u0101ja' (teacher) is feminine, so the adjective 'jauns' needs to be in its feminine form 'jauna'.\", \n    \"corrected\": \"Vi\u0146a ir jauna skolot\u0101ja.\"\n}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 2,
+          "wrong_forms_absent": false,
+          "correction_correct": false,
+          "corrected_quality": 0.9034982323646545,
+          "corrected_acceptable": true,
+          "no_jargon": false,
+          "score": 0.4,
+          "student": "Es dz\u012bvo R\u012bga.",
+          "response": "{\n    \"explanation\": \"The verb 'dz\u012bvot' (to live) needs to be conjugated to match the first-person singular form, which is 'dz\u012bvoju'. Also, the city name 'R\u012bga' should be in the locative case, which means adding an '-\u0101' ending.\", \n    \"corrected\": \"Es dz\u012bvoju R\u012bg\u0101.\"\n}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.592416524887085,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "\u0160odien es studenti.",
+          "response": "{\n    \"explanation\": \"The sentence is missing the verb 'to be' (b\u016bt), which is essential in Latvian. Without the verb 'esmu' (I am), the sentence is incomplete and grammatically incorrect.\",\n    \"corrected\": \"\u0160odien es esmu students.\"\n}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.8517398595809936,
+          "corrected_acceptable": true,
+          "no_jargon": false,
+          "score": 0.8,
+          "student": "M\u0113s esam veikals.",
+          "response": "{\n    \"explanation\": \"When talking about being located in a place, Latvian uses the location form (locative case) instead of the basic subject form. In this case, 'veikals' changes to 'veikal\u0101' to show that 'we are in the store'.\", \n    \"corrected\": \"M\u0113s esam veikal\u0101.\"\n}"
+        },
+        {
+          "parse": true,
+          "right_forms_present": 1,
+          "wrong_forms_absent": true,
+          "correction_correct": true,
+          "corrected_quality": 0.8297924518585205,
+          "corrected_acceptable": true,
+          "no_jargon": true,
+          "score": 1.0,
+          "student": "Mans m\u0101sa ir laba.",
+          "response": "{\n    \"explanation\": \"In Latvian, adjectives must match the gender of the noun they describe. 'M\u0101sa' (sister) is a feminine noun, so the adjective 'laba' needs a feminine ending.\", \n    \"corrected\": \"Mana m\u0101sa ir laba.\"\n}"
+        }
+      ],
+      "mean_score": 0.867
+    },
+    "conversation": {
+      "items": [
+        {
+          "sentence_count": 4,
+          "within_count_limit": false,
+          "avg_quality": 0.667,
+          "all_acceptable": true,
+          "max_sentence_words": 5,
+          "within_word_limit": true,
+          "score": 0.667,
+          "prompt": "Past\u0101sti par savu \u0123imeni.",
+          "response": "Man\u0101 \u0123imen\u0113 ir \u010detri cilv\u0113ki. T\u0113vs str\u0101d\u0101 biroj\u0101. M\u0101te ir skolot\u0101ja. Es m\u012blu savu \u0123imeni."
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.796,
+          "all_acceptable": true,
+          "max_sentence_words": 8,
+          "within_word_limit": true,
+          "score": 0.918,
+          "prompt": "Iepaz\u012bstini ar sevi.",
+          "response": "Sveiki! Es esmu skolot\u0101ja. Man sauc L\u012bga un es m\u0101cu latvie\u0161u valodu."
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.775,
+          "all_acceptable": true,
+          "max_sentence_words": 5,
+          "within_word_limit": true,
+          "score": 0.91,
+          "prompt": "K\u0101 tu nok\u013c\u016bsti uz darbu?",
+          "response": "Es braucu ar autobusu. Tas ir \u0113rti un l\u0113ti. Man pat\u012bk skat\u012bties pa logu."
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.557,
+          "all_acceptable": false,
+          "max_sentence_words": 5,
+          "within_word_limit": true,
+          "score": 0.523,
+          "prompt": "Apraksti \u0161odienas laiku.",
+          "response": "\u0160odien ir auksts un m\u0101ko\u0146ains. L\u012bst nedaudz lietus. Es n\u0113s\u0101ju siltu jaku."
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.573,
+          "all_acceptable": true,
+          "max_sentence_words": 6,
+          "within_word_limit": true,
+          "score": 0.829,
+          "prompt": "Ko tu \u0161or\u012bt \u0113di brokast\u012bs?",
+          "response": "Es ap\u0113du auzu putru ar ban\u0101nu. \nMan gar\u0161oja piens un maize.\nBrokastis bija gar\u0161\u012bgas!"
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.753,
+          "all_acceptable": true,
+          "max_sentence_words": 4,
+          "within_word_limit": true,
+          "score": 0.901,
+          "prompt": "Past\u0101sti, kur tu dz\u012bvo.",
+          "response": "Es dz\u012bvoju R\u012bg\u0101. Mana m\u0101ja ir skaista. Man pat\u012bk mana pils\u0113ta."
+        },
+        {
+          "sentence_count": 3,
+          "within_count_limit": true,
+          "avg_quality": 0.659,
+          "all_acceptable": true,
+          "max_sentence_words": 4,
+          "within_word_limit": true,
+          "score": 0.864,
+          "prompt": "Vienojies tikties r\u012bt pulksten 15.",
+          "response": "Labi, satik\u0161os r\u012bt p\u0113cpusdien\u0101.\nPulksten tr\u012bs b\u016b\u0161u gatavs.\nKur m\u0113s tiksimies?"
+        },
+        {
+          "sentence_count": 6,
+          "within_count_limit": false,
+          "avg_quality": 0.591,
+          "all_acceptable": true,
+          "max_sentence_words": 22,
+          "within_word_limit": false,
+          "score": 0.536,
+          "prompt": "Pajaut\u0101 veikal\u0101 par cenu.",
+          "response": "Sveiki! Es gribu nopirkt \u0161o.\nCik tas maks\u0101?\nPaldies par pal\u012bdz\u012bbu!\n\n(Translation explanation: This is a simple dialogue for asking about price in a shop, using basic A1-A2 vocabulary and short, clear sentences.)"
+        }
+      ],
+      "mean_score": 0.768
+    },
+    "writing": {
+      "items": [
+        {
+          "parse": true,
+          "error_recall": 1.0,
+          "corrected_quality": 0.8071025013923645,
+          "corrected_acceptable": true,
+          "matches_reference": 1.0,
+          "score": 1.0,
+          "text": "Vi\u0146iem ir tr\u012bs b\u0113rni un vi\u0146i ir laim\u012bgu.",
+          "response": "{\n    \"corrected_text\": \"Vi\u0146iem ir tr\u012bs b\u0113rni un vi\u0146i ir laim\u012bgi.\",\n    \"errors\": [\n        {\n            \"wrong\": \"laim\u012bgu\",\n            \"right\": \"laim\u012bgi\",\n            \"type\": \"Adjective Agreement\",\n            \"explanation\": \"The adjective 'laim\u012bgi' must agree with the subject 'vi\u0146i' (they) in number and case. Here it should be in the nominative plural masculine form.\"\n        }\n    ]\n}"
+        },
+        {
+          "parse": true,
+          "error_recall": 1.0,
+          "corrected_quality": 0.5901755034923554,
+          "corrected_acceptable": true,
+          "matches_reference": 1.0,
+          "score": 1.0,
+          "text": "Mans m\u0101sa ir \u013coti skaists.",
+          "response": "{\n    \"corrected_text\": \"Mana m\u0101sa ir \u013coti skaista.\",\n    \"errors\": [\n        {\n            \"wrong\": \"Mans\",\n            \"right\": \"Mana\",\n            \"type\": \"Gender agreement\",\n            \"explanation\": \"The possessive pronoun 'mans' is masculine, but 'm\u0101sa' (sister) is feminine, so it should be 'mana'\"\n        },\n        {\n            \"wrong\": \"skaists\",\n            \"right\": \"skaista\",\n            \"type\": \"Gender agreement\",\n            \"explanation\": \"The adjective 'skaists' is masculine, but describing a feminine noun 'm\u0101sa', so it should be 'skaista'\"\n        }\n    ]\n}"
+        },
+        {
+          "parse": true,
+          "error_recall": 1.0,
+          "corrected_quality": 0.5935534060001373,
+          "corrected_acceptable": true,
+          "matches_reference": 0.5,
+          "score": 0.9,
+          "text": "Vakar es iet uz veikalu ar mans draugs.",
+          "response": "{\n    \"corrected_text\": \"Vakar es g\u0101ju uz veikalu ar savu draugu.\",\n    \"errors\": [\n        {\n            \"wrong\": \"iet\",\n            \"right\": \"g\u0101ju\",\n            \"type\": \"Verb conjugation\",\n            \"explanation\": \"The verb 'iet' (to go) needs to be conjugated in past tense first person singular\"\n        },\n        {\n            \"wrong\": \"mans draugs\",\n            \"right\": \"savu draugu\",\n            \"type\": \"Possessive/Case agreement\",\n            \"explanation\": \"When referring to accompanying someone, use 'savu' and the accusative case 'draugu'\"\n        }\n    ]\n}"
+        },
+        {
+          "parse": true,
+          "error_recall": 1.0,
+          "corrected_quality": 0.837560272216797,
+          "corrected_acceptable": true,
+          "matches_reference": 1.0,
+          "score": 1.0,
+          "text": "M\u0101ja ir liels un siltums.",
+          "response": "{\n    \"corrected_text\": \"M\u0101ja ir liela un silta.\",\n    \"errors\": [\n        {\n            \"wrong\": \"liels\",\n            \"right\": \"liela\",\n            \"type\": \"Adjective Agreement\",\n            \"explanation\": \"The adjective 'liels' (big) must agree with the feminine noun 'm\u0101ja' in gender and case. For feminine nouns, the adjective should be 'liela'.\"\n        },\n        {\n            \"wrong\": \"siltums\",\n            \"right\": \"silta\",\n            \"type\": \"Part of Speech Error\",\n            \"explanation\": \"'Siltums' is a noun meaning 'warmth', but the context requires an adjective. The correct adjective form is 'silta' (warm).\"\n        }\n    ]\n}"
+        },
+        {
+          "parse": true,
+          "error_recall": 1.0,
+          "corrected_quality": 0.8754870653152466,
+          "corrected_acceptable": true,
+          "matches_reference": 1.0,
+          "score": 1.0,
+          "text": "Es dz\u012bvo R\u012bga kop\u0101 ar mans \u0123imene.",
+          "response": "{\n    \"corrected_text\": \"Es dz\u012bvoju R\u012bg\u0101 kop\u0101 ar manu \u0123imeni.\",\n    \"errors\": [\n        {\n            \"wrong\": \"dz\u012bvo\",\n            \"right\": \"dz\u012bvoju\",\n            \"type\": \"verb conjugation\",\n            \"explanation\": \"First-person singular present tense of 'dz\u012bvot' requires '-ju' ending\"\n        },\n        {\n            \"wrong\": \"R\u012bga\",\n            \"right\": \"R\u012bg\u0101\",\n            \"type\": \"locative case\",\n            \"explanation\": \"City names require the locative case with '-\u0101' ending when indicating location\"\n        },\n        {\n            \"wrong\": \"mans\",\n            \"right\": \"manu\",\n            \"type\": \"case agreement\",\n            \"explanation\": \"Possessive pronoun must match the grammatical case of the noun, which here requires the accusative case\"\n        },\n        {\n            \"wrong\": \"\u0123imene\",\n            \"right\": \"\u0123imeni\",\n            \"type\": \"case agreement\",\n            \"explanation\": \"Noun requires accusative case when used with the preposition 'ar'\"\n        }\n    ]\n}"
+        }
+      ],
+      "mean_score": 0.98
+    },
+    "instruction": {
+      "items": [
+        {
+          "check": "single_sentence_no_preamble",
+          "single_line": true,
+          "no_preamble": true,
+          "score": 1.0,
+          "id": "no_preamble",
+          "response": "\u0160odien es eju."
+        },
+        {
+          "check": "json_fields_sentence_answer_hint",
+          "has_fields": true,
+          "has_blank": true,
+          "score": 1.0,
+          "id": "json_nested",
+          "response": "{\n    \"sentence\": \"Latvian with ___\",\n    \"answer\": \"valoda\",\n    \"hint\": \"language\"\n}"
+        },
+        {
+          "check": "json_array_5",
+          "valid_json": true,
+          "correct_length": true,
+          "score": 1.0,
+          "id": "json_array",
+          "response": "{\n    \"words\": [\n        \"maize\",\n        \"\u016bdens\",\n        \"piens\",\n        \"siers\",\n        \"kartupelis\"\n    ]\n}"
+        },
+        {
+          "check": "latvian_only",
+          "appears_latvian": true,
+          "score": 1.0,
+          "id": "latvian_only",
+          "response": "Ka\u0137is ir maigs, neatkar\u012bgs dz\u012bvnieks ar zeltain\u0101m ac\u012bm, kas m\u012bl gul\u0113t saul\u0113 un med\u012bt mazus kukai\u0146us."
+        },
+        {
+          "check": "max_8_words_per_sentence",
+          "sentences": 2,
+          "over_limit": 0,
+          "score": 1.0,
+          "id": "max_words",
+          "response": "Es pamostos un dzertu karstu kafiju.\nTad es mazg\u0101jos un sa\u0123\u0113rbjos \u0101tri."
+        }
+      ],
+      "mean_score": 1.0
+    }
+  },
+  "elapsed_s": 19.6,
+  "timestamp": "2026-05-23T16:25:44.387112"
+}

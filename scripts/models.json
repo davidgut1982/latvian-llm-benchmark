@@ -1,0 +1,369 @@
+[
+  {
+    "id": "local/eurollm-9b-instruct-q4",
+    "out_per_m": 0.0,
+    "note": "self-hosted Q4_K_M on RTX 3060, utter-project/EuroLLM-9B-Instruct"
+  },
+  {
+    "id": "openai/gpt-4o-mini",
+    "out_per_m": 0.6,
+    "note": "baseline, spot-checked 90%"
+  },
+  {
+    "id": "openai/gpt-4.1-nano",
+    "out_per_m": 0.4
+  },
+  {
+    "id": "openai/gpt-4.1-mini",
+    "out_per_m": 1.6,
+    "note": "spot-checked 0% \u2192 max_tokens bug (now fixed)"
+  },
+  {
+    "id": "openai/gpt-4.1",
+    "out_per_m": 8.0,
+    "note": "spot-checked 95%"
+  },
+  {
+    "id": "openai/gpt-5.4-nano",
+    "out_per_m": 1.25
+  },
+  {
+    "id": "openai/gpt-5.4-mini",
+    "out_per_m": 4.5
+  },
+  {
+    "id": "google/gemma-3-4b-it",
+    "out_per_m": 0.08
+  },
+  {
+    "id": "google/gemma-3-12b-it",
+    "out_per_m": 0.13
+  },
+  {
+    "id": "google/gemma-3-27b-it",
+    "out_per_m": 0.16,
+    "note": "candidate"
+  },
+  {
+    "id": "google/gemma-4-26b-a4b-it",
+    "out_per_m": 0.33
+  },
+  {
+    "id": "google/gemma-4-31b-it",
+    "out_per_m": 0.37
+  },
+  {
+    "id": "google/gemma-2-27b-it",
+    "out_per_m": 0.65,
+    "note": "spot-checked 89%"
+  },
+  {
+    "id": "google/gemini-2.0-flash-001",
+    "out_per_m": 0.4
+  },
+  {
+    "id": "google/gemini-2.0-flash-lite-001",
+    "out_per_m": 0.3
+  },
+  {
+    "id": "google/gemini-2.5-flash",
+    "out_per_m": 2.5
+  },
+  {
+    "id": "google/gemini-2.5-flash-lite",
+    "out_per_m": 0.4
+  },
+  {
+    "id": "qwen/qwen3-coder-plus",
+    "out_per_m": 3.25,
+    "note": "current tutor model"
+  },
+  {
+    "id": "qwen/qwen3-8b",
+    "out_per_m": 0.4
+  },
+  {
+    "id": "qwen/qwen3-14b",
+    "out_per_m": 0.24
+  },
+  {
+    "id": "qwen/qwen3-32b",
+    "out_per_m": 0.28
+  },
+  {
+    "id": "qwen/qwen3-235b-a22b",
+    "out_per_m": 1.82
+  },
+  {
+    "id": "qwen/qwen3-max",
+    "out_per_m": 3.9
+  },
+  {
+    "id": "qwen/qwen3-max-thinking",
+    "out_per_m": 3.9
+  },
+  {
+    "id": "qwen/qwen3.5-9b",
+    "out_per_m": 0.15
+  },
+  {
+    "id": "qwen/qwen3.5-27b",
+    "out_per_m": 1.56
+  },
+  {
+    "id": "qwen/qwen3.5-35b-a3b",
+    "out_per_m": 1.0
+  },
+  {
+    "id": "qwen/qwen3.5-122b-a10b",
+    "out_per_m": 2.08
+  },
+  {
+    "id": "qwen/qwen-2.5-7b-instruct",
+    "out_per_m": 0.1
+  },
+  {
+    "id": "qwen/qwen-2.5-72b-instruct",
+    "out_per_m": 0.4,
+    "note": "spot-checked 91% exact"
+  },
+  {
+    "id": "qwen/qwen-2.5-32b-instruct",
+    "out_per_m": 1.0,
+    "note": "general variant (not coder)"
+  },
+  {
+    "id": "qwen/qwen3-coder-30b-a3b-instruct",
+    "out_per_m": 0.27
+  },
+  {
+    "id": "qwen/qwen3-vl-32b-instruct",
+    "out_per_m": 0.42
+  },
+  {
+    "id": "qwen/qwen-plus",
+    "out_per_m": 0.78
+  },
+  {
+    "id": "meta-llama/llama-3.1-8b-instruct",
+    "out_per_m": 0.05,
+    "note": "spot-checked 79% (logprob=63%)"
+  },
+  {
+    "id": "meta-llama/llama-3.1-70b-instruct",
+    "out_per_m": 0.4,
+    "note": "spot-checked 92%"
+  },
+  {
+    "id": "meta-llama/llama-3.3-70b-instruct",
+    "out_per_m": 0.32
+  },
+  {
+    "id": "meta-llama/llama-3.2-1b-instruct",
+    "out_per_m": 0.2
+  },
+  {
+    "id": "meta-llama/llama-3.2-3b-instruct",
+    "out_per_m": 0.34
+  },
+  {
+    "id": "meta-llama/llama-3.2-11b-vision-instruct",
+    "out_per_m": 0.25
+  },
+  {
+    "id": "meta-llama/llama-4-scout",
+    "out_per_m": 0.3
+  },
+  {
+    "id": "meta-llama/llama-4-maverick",
+    "out_per_m": 0.6
+  },
+  {
+    "id": "mistralai/mistral-nemo",
+    "out_per_m": 0.03
+  },
+  {
+    "id": "mistralai/ministral-3b-2512",
+    "out_per_m": 0.1
+  },
+  {
+    "id": "mistralai/ministral-8b-2512",
+    "out_per_m": 0.15
+  },
+  {
+    "id": "mistralai/ministral-14b-2512",
+    "out_per_m": 0.2
+  },
+  {
+    "id": "mistralai/mistral-small-3.2-24b-instruct",
+    "out_per_m": 0.2
+  },
+  {
+    "id": "mistralai/mistral-small-2603",
+    "out_per_m": 0.6
+  },
+  {
+    "id": "mistralai/mistral-saba",
+    "out_per_m": 0.6
+  },
+  {
+    "id": "mistralai/mistral-large-2512",
+    "out_per_m": 1.5
+  },
+  {
+    "id": "mistralai/mistral-medium-3",
+    "out_per_m": 2.0
+  },
+  {
+    "id": "anthropic/claude-3-haiku",
+    "out_per_m": 1.25
+  },
+  {
+    "id": "anthropic/claude-3.5-haiku",
+    "out_per_m": 4.0
+  },
+  {
+    "id": "anthropic/claude-haiku-4.5",
+    "out_per_m": 5.0
+  },
+  {
+    "id": "microsoft/phi-4",
+    "out_per_m": 0.14
+  },
+  {
+    "id": "microsoft/phi-4-mini-instruct",
+    "out_per_m": 0.35
+  },
+  {
+    "id": "amazon/nova-micro-v1",
+    "out_per_m": 0.14
+  },
+  {
+    "id": "amazon/nova-lite-v1",
+    "out_per_m": 0.24
+  },
+  {
+    "id": "amazon/nova-pro-v1",
+    "out_per_m": 3.2
+  },
+  {
+    "id": "nvidia/nemotron-nano-9b-v2",
+    "out_per_m": 0.16
+  },
+  {
+    "id": "nvidia/nemotron-3-super-120b-a12b",
+    "out_per_m": 0.45
+  },
+  {
+    "id": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+    "out_per_m": 0.4
+  },
+  {
+    "id": "cohere/command-r7b-12-2024",
+    "out_per_m": 0.15
+  },
+  {
+    "id": "cohere/command-r-08-2024",
+    "out_per_m": 0.6
+  },
+  {
+    "id": "ibm-granite/granite-4.0-h-micro",
+    "out_per_m": 0.11
+  },
+  {
+    "id": "ibm-granite/granite-4.1-8b",
+    "out_per_m": 0.1
+  },
+  {
+    "id": "nousresearch/hermes-3-llama-3.1-70b",
+    "out_per_m": 0.3
+  },
+  {
+    "id": "nousresearch/hermes-4-70b",
+    "out_per_m": 0.4
+  },
+  {
+    "id": "x-ai/grok-4.3",
+    "out_per_m": 2.5
+  },
+  {
+    "id": "moonshotai/kimi-k2",
+    "out_per_m": 2.3
+  },
+  {
+    "id": "moonshotai/kimi-k2.5",
+    "out_per_m": 1.9
+  },
+  {
+    "id": "minimax/minimax-m2",
+    "out_per_m": 1.0
+  },
+  {
+    "id": "minimax/minimax-m2.5",
+    "out_per_m": 1.15
+  },
+  {
+    "id": "z-ai/glm-4-32b",
+    "out_per_m": 0.1
+  },
+  {
+    "id": "z-ai/glm-4.5",
+    "out_per_m": 2.2
+  },
+  {
+    "id": "z-ai/glm-4.7",
+    "out_per_m": 1.75
+  },
+  {
+    "id": "z-ai/glm-5",
+    "out_per_m": 1.92
+  },
+  {
+    "id": "upstage/solar-pro-3",
+    "out_per_m": 0.6
+  },
+  {
+    "id": "inception/mercury-2",
+    "out_per_m": 0.75
+  },
+  {
+    "id": "prime-intellect/intellect-3",
+    "out_per_m": 1.1
+  },
+  {
+    "id": "mistralai/mistral-7b-instruct-v0.1",
+    "out_per_m": 0.19
+  },
+  {
+    "id": "liquid/lfm-2-24b-a2b",
+    "out_per_m": 0.12
+  },
+  {
+    "id": "rekaai/reka-flash-3",
+    "out_per_m": 0.2
+  },
+  {
+    "id": "allenai/olmo-3-32b-think",
+    "out_per_m": 0.5
+  },
+  {
+    "id": "tencent/hunyuan-a13b-instruct",
+    "out_per_m": 0.57
+  },
+  {
+    "id": "baidu/ernie-4.5-21b-a3b",
+    "out_per_m": 0.28
+  },
+  {
+    "id": "baidu/ernie-4.5-300b-a47b",
+    "out_per_m": 1.1
+  },
+  {
+    "id": "perplexity/sonar",
+    "out_per_m": 1.0
+  },
+  {
+    "id": "ai21/jamba-large-1.7",
+    "out_per_m": 8.0
+  }
+]

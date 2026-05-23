@@ -1,0 +1,12 @@
+{
+  "model": "mistralai/ministral-14b-2512",
+  "score": 0.89,
+  "correct": 89,
+  "total": 100,
+  "errors": 0,
+  "elapsed_s": 5.7,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:16:40.335701"
+}

@@ -1,0 +1,12 @@
+{
+  "model": "amazon/nova-micro-v1",
+  "score": 0.8240740740740741,
+  "correct": 267,
+  "total": 895,
+  "errors": 571,
+  "elapsed_s": 91.8,
+  "limit": 895,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T17:29:22.883760"
+}

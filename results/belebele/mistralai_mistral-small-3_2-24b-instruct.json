@@ -1,0 +1,12 @@
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "score": 0.9083798882681564,
+  "correct": 813,
+  "total": 895,
+  "errors": 0,
+  "elapsed_s": 52.0,
+  "limit": 895,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T17:38:15.861085"
+}

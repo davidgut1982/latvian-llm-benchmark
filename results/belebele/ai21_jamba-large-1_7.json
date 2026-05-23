@@ -1,0 +1,12 @@
+{
+  "model": "ai21/jamba-large-1.7",
+  "score": 0.8469387755102041,
+  "correct": 83,
+  "total": 100,
+  "errors": 2,
+  "elapsed_s": 12.2,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T15:01:50.959418"
+}

@@ -1,0 +1,14 @@
+{
+  "z-ai": {
+    "reason": "API reliability — glm-4.7 and glm-5 returned 0% scores with no API errors (silent data corruption or routing failure). Fast models (glm-4-32b 13s, glm-4.5 13s) excluded for family consistency given the reliability evidence. glm-4.5 at 99% warrants independent verification.",
+    "models_affected": ["z-ai/glm-4-32b", "z-ai/glm-4.5", "z-ai/glm-4.7", "z-ai/glm-5"]
+  },
+  "deepseek": {
+    "reason": "Scope decision, not quality exclusion. R1 thinking models: 374s/50 samples, unsuitable for interactive use. V3 variants (86-91%, 9-15s) would likely qualify on merit. Community encouraged to re-run.",
+    "models_affected": ["deepseek/deepseek-r1", "deepseek/deepseek-r1-0528", "deepseek/deepseek-chat", "deepseek/deepseek-chat-v3-0324", "deepseek/deepseek-v3.2"]
+  },
+  "vision": {
+    "reason": "Vision/multimodal models evaluate a different capability surface. Excluded to keep comparison within pure text models.",
+    "models_affected": ["qwen/qwen3-vl-32b-instruct", "meta-llama/llama-3.2-11b-vision-instruct"]
+  }
+}

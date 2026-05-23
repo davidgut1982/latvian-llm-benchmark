@@ -1,0 +1,12 @@
+{
+  "model": "qwen/qwen3.5-122b-a10b",
+  "score": 0.9661016949152542,
+  "correct": 57,
+  "total": 100,
+  "errors": 41,
+  "elapsed_s": 110.9,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:14:15.119878"
+}

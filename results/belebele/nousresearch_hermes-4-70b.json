@@ -1,0 +1,12 @@
+{
+  "model": "nousresearch/hermes-4-70b",
+  "score": 0.8972067039106145,
+  "correct": 803,
+  "total": 895,
+  "errors": 0,
+  "elapsed_s": 40.6,
+  "limit": 895,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T17:40:01.562911"
+}

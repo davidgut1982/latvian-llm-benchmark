@@ -1,0 +1,12 @@
+{
+  "model": "minimax/minimax-m2",
+  "score": 0.0,
+  "correct": 0,
+  "total": 100,
+  "errors": 10,
+  "elapsed_s": 3.3,
+  "limit": 100,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T14:55:31.286954"
+}

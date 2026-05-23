@@ -1,0 +1,12 @@
+{
+  "model": "ibm-granite/granite-4.1-8b",
+  "score": 0.7988826815642458,
+  "correct": 715,
+  "total": 895,
+  "errors": 0,
+  "elapsed_s": 24.7,
+  "limit": 895,
+  "method": "5-shot generative A/B/C/D",
+  "dataset": "facebook/belebele lvs_Latn",
+  "timestamp": "2026-05-23T17:31:32.835236"
+}
